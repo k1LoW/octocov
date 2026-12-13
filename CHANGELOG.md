@@ -1,5 +1,12 @@
 # Changelog
 
+## [v0.83.6](https://github.com/k1LoW/octocov/compare/v0.83.5...v0.83.6) - 2026-12-13
+
+### Other Changes
+- chore: bump go directive to 1.26.12 and x/net to v0.64.0 by @k1LoW in https://github.com/k1LoW/octocov/pull/840
+- chore(deps): bump github.com/klauspost/compress from 1.19.2 to 1.20.2 by @dependabot[bot] in https://github.com/k1LoW/octocov/pull/839
+- chore(deps): bump the dependencies group across 1 directory with 19 updates by @dependabot[bot] in https://github.com/k1LoW/octocov/pull/838
+
 ## [v0.83.5](https://github.com/k1LoW/octocov/compare/v0.83.4...v0.83.5) - 2026-11-05
 
 ### Other Changes
