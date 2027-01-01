@@ -42,6 +42,12 @@ type Coverage struct {
 	Files   FileCoverages `json:"files"`
 }
 
+func New() *Coverage {
+	return &Coverage{
+		Files: FileCoverages{},
+	}
+}
+
 type FileCoverage struct {
 	Type Type   `json:"type"`
 	File string `json:"file"`
@@ -322,12 +328,6 @@ type BlockCoverages []*BlockCoverage
 type Processor interface {
 	Name() string
 	ParseReport(path string) (*Coverage, string, error)
-}
-
-func New() *Coverage {
-	return &Coverage{
-		Files: FileCoverages{},
-	}
 }
 
 func (c *Coverage) DeleteBlockCoverages() {
